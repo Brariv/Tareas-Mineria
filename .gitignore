@@ -208,15 +208,3 @@ __marimo__/
 
 # Notebook output files (generated on execution)
 *_executed.ipynb
-svd_movielens.png
-bc_feature_distribution.png
-tsne_breast_cancer.png
-tsne_3d_breast_cancer.png
-umap_breast_cancer.png
-umap_mindist_breast_cancer.png
-tsne_vs_umap.png
-ica_eeg_raw.png
-ica_components.png
-ica_spectra.png
-ica_correlation.png
-ica_reconstruction.png
