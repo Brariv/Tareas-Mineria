@@ -208,3 +208,6 @@ __marimo__/
 
 # Notebook output files (generated on execution)
 *_executed.ipynb
+
+.direnv/
+.virtual_documents/
